@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="GIRCheckViewController" customModule="GolfHoleTracker" customModuleProvider="target">
+            <connections>
+                <outlet property="checkButton" destination="4Gb-8d-nwZ" id="GDw-j1-uvs"/>
+                <outlet property="girResultLabel" destination="eOh-Sh-ldK" id="Zf8-Pe-Q5D"/>
+                <outlet property="parLabel" destination="2t6-Tp-H22" id="CkK-KA-cfG"/>
+                <outlet property="resultNilHeightConstraint" destination="iLv-oE-ac3" id="VEj-Vi-KxA"/>
+                <outlet property="tableView" destination="zFV-jc-g0E" id="PZQ-V5-Z8r"/>
+                <outlet property="view" destination="iN0-l3-epB" id="Taa-eN-Pzk"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Par: 3" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2t6-Tp-H22">
+                    <rect key="frame" x="16" y="126" width="361" height="18"/>
+                    <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="zFV-jc-g0E">
+                    <rect key="frame" x="0.0" y="144" width="393" height="648"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="92n-pX-NO8"/>
+                        <outlet property="delegate" destination="-1" id="N1T-Dj-1Vl"/>
+                    </connections>
+                </tableView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="top" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4Gb-8d-nwZ">
+                    <rect key="frame" x="16" y="792" width="361" height="40"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="bFd-8p-aRz"/>
+                    </constraints>
+                    <color key="tintColor" systemColor="systemGreenColor"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Check GIR">
+                        <fontDescription key="titleFontDescription" style="UICTFontTextStyleHeadline"/>
+                    </buttonConfiguration>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eOh-Sh-ldK">
+                    <rect key="frame" x="16" y="144" width="361" height="0.0"/>
+                    <constraints>
+                        <constraint firstAttribute="height" priority="900" constant="25" id="Uv3-W7-gxp"/>
+                        <constraint firstAttribute="height" id="iLv-oE-ac3"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="eOh-Sh-ldK" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="16" id="2FA-Cw-84s"/>
+                <constraint firstItem="2t6-Tp-H22" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="16" id="Dwr-BC-k0u"/>
+                <constraint firstItem="zFV-jc-g0E" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="Mcn-Jy-N3S"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="eOh-Sh-ldK" secondAttribute="trailing" constant="16" id="P9S-ti-flo"/>
+                <constraint firstAttribute="bottom" secondItem="4Gb-8d-nwZ" secondAttribute="bottom" constant="20" id="RGn-Xa-B9O"/>
+                <constraint firstItem="eOh-Sh-ldK" firstAttribute="top" secondItem="2t6-Tp-H22" secondAttribute="bottom" id="XLQ-I0-4GG"/>
+                <constraint firstItem="2t6-Tp-H22" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" constant="8" id="bjT-8X-gyG"/>
+                <constraint firstItem="4Gb-8d-nwZ" firstAttribute="top" secondItem="zFV-jc-g0E" secondAttribute="bottom" id="dJl-QF-2Pe"/>
+                <constraint firstItem="zFV-jc-g0E" firstAttribute="top" secondItem="eOh-Sh-ldK" secondAttribute="bottom" id="dYa-9v-eZe"/>
+                <constraint firstItem="4Gb-8d-nwZ" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="16" id="ejB-sv-9lf"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="zFV-jc-g0E" secondAttribute="trailing" id="ggp-Xe-DpH"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="4Gb-8d-nwZ" secondAttribute="trailing" constant="16" id="hCu-t2-9Hc"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="2t6-Tp-H22" secondAttribute="trailing" constant="16" id="hz5-ha-cP1"/>
+            </constraints>
+            <point key="canvasLocation" x="136.64122137404578" y="110.56338028169014"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
